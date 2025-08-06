@@ -1,0 +1,22 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "wails-template",
+  "outputfilename": "template",
+  "assetdir": "frontend/dist",
+  "frontend:install": "yarn install",
+  "frontend:build": "yarn build",
+  "frontend:dev:watcher": "yarn dev",
+  "frontend:dev:serverUrl": "auto",
+  "wailsjsdir": "frontend/wailsjs",
+  "build:dir": "build",
+  "frontend:dir": "frontend",
+  "debounceMS": 500,
+  "info": {
+    "companyName": "ETWO Studios",
+    "productName": "wails-template",
+    "productVersion": "1.0.0",
+    "copyright": "Copyright © Zoe Woods",
+    "comments": "Built using Wails (https://wails.io)"
+  },
+  "nsisType": "multiple"
+}
